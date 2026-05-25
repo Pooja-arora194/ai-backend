@@ -35,7 +35,7 @@ io.on("connection", (socket) => {
     console.log("Disconnected");
   });
 });
-
-server.listen(process.env.PORT, () => {
-  console.log(`Server running on ${process.env.PORT}`);
+const PORT = process.env.PORT || 5000;
+server.listen(PORT, () => {
+  console.log(`Server running on ${PORT}`);
 });
